@@ -1,0 +1,12 @@
+InpaintBench/
+│
+├── main.py        ← experiment runner
+├── config/        ← experiment and component settings
+├── experiment/    ← runnable presets
+├── data/          ← split loading, generator filtering, sampling, and collation
+├── augmentation/  ← image and mask transforms
+├── window/        ← generator timelines and window strategies
+├── model/         ← benchmark model interface and implementations
+├── train/         ← Fabric setup, training, evaluation, and checkpoints
+├── metric/        ← metric presets and computation
+└── logger/        ← CSV and TensorBoard backends
